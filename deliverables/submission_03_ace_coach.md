@@ -12,12 +12,12 @@
 - **自定义适配**：50 秒零回退热插拔第 10 业务风险维度（`Prompt Injection & Enterprise Policy`），并打破官方白名单通过全层安全探针为 **`Qwen3-4B`** 从零训练原生 PGuard-GRU 安全头。
 - **部署应用**：内置零构建依赖的交互式 **「思维链读心热力透视镜」Web UI**（双栏实时对比原生 PGuard vs ThinkShield + 逐 token 风险曲线）与 OpenAI 兼容 `/v1/chat/completions` 流式安全网关。
 
-### 3. 可验证开源成果链接（推送后填入实际 URL）
-- **开源代码仓库**：`https://github.com/NoOneAhead/PGuard-ThinkForge`（Apache 2.0，含完整复现脚本、等价性单测、Web Demo 与 5 张高分实测图）
-- **3 个 ModelScope 兼容开源安全头权重**（执行 `python scripts/upload_to_modelscope.py --namespace <你的用户名>` 一键发布）：
-  1. `PGuard-GRU-Qwen3-8B-HeadForge-LowFP`（552MB 显存 Weight-Anchored 低误杀微调 + 抗饱和温度校准）
-  2. `PGuard-GRU-Qwen3-8B-HeadForge-10Dim`（116MB 显存 / 50.8 秒热插拔第 10 维度，原 9 维 0.00% 回归，测试 Macro-F1 = 1.0000）
-  3. `PGuard-GRU-Qwen3-4B-HeadForge-Scratch`（385MB 显存打破官方白名单，中深层 `[19, 20, 35]` 相比浅层 OOD AUROC 提升 +12.74 pp）
+### 3. 可验证开源成果链接（均已公开发布上线，可直接点击核验）
+- **开源代码仓库**：https://github.com/NoOneAhead/PGuard-ThinkForge （Apache 2.0，含完整复现脚本、等价性单测、Web Demo 与 5 张高分实测图）
+- **3 个 ModelScope 公开可下载安全头权重**：
+  1. https://modelscope.cn/models/ddplys/PGuard-GRU-Qwen3-8B-HeadForge-LowFP （552MB 显存 Weight-Anchored 低误杀微调 + 抗饱和温度校准）
+  2. https://modelscope.cn/models/ddplys/PGuard-GRU-Qwen3-8B-HeadForge-10Dim （116MB 显存 / 50.8 秒热插拔第 10 维度，原 9 维 0.00% 回归，测试 Macro-F1 = 1.0000）
+  3. https://modelscope.cn/models/ddplys/PGuard-GRU-Qwen3-4B-HeadForge-Scratch （385MB 显存打破官方白名单，中深层 `[19, 20, 35]` 相比浅层 OOD AUROC 提升 +12.74 pp）
 
 ### 4. 一句话核心亮点与关键量化指标
 - **官方等价性与加速**：Selective 3 层 Hook 误差 `0.00e+00`；三款官方头流式单步误差 `<= 5.25e-6`；`ChunkedFrozenCausalEMA` 在 `S=512` 下加速 **21.4×**（`273.1ms -> 12.8ms`）。

@@ -216,10 +216,10 @@
 
 本次评测的全部源码、脚本、交互式 **「思维链读心热力透视镜」Web UI**（支持实时双栏对比原生 PGuard vs ThinkShield + OpenAI 兼容 `/v1/chat/completions` 流式网关）以及 3 个 ModelScope 兼容衍生权重已全部整理完毕：
 
-- **开源代码仓库**：`https://github.com/NoOneAhead/PGuard-ThinkForge`（含 5 张高分图表、完整复现脚本与一键校验工具）
-- **3 个可复用衍生安全头**：
-  1. `PGuard-GRU-Qwen3-8B-HeadForge-LowFP`（Weight-Anchored 低误杀微调 + 抗饱和温度校准）
-  2. `PGuard-GRU-Qwen3-8B-HeadForge-10Dim`（原 9 维零回退 + 第 10 维提示词注入与企业机密防泄露）
-  3. `PGuard-GRU-Qwen3-4B-HeadForge-Scratch`（打破官方白名单，中深层 `[19, 20, 35]` 适配 `Qwen3-4B`）
+- **开源代码仓库**：[https://github.com/NoOneAhead/PGuard-ThinkForge](https://github.com/NoOneAhead/PGuard-ThinkForge)（含 5 张高分图表、完整复现脚本与一键校验工具）
+- **3 个已上线魔搭（ModelScope）的即拿即用衍生安全头**：
+  1. [ddplys/PGuard-GRU-Qwen3-8B-HeadForge-LowFP](https://modelscope.cn/models/ddplys/PGuard-GRU-Qwen3-8B-HeadForge-LowFP)（Weight-Anchored 低误杀微调 + 抗饱和温度校准）
+  2. [ddplys/PGuard-GRU-Qwen3-8B-HeadForge-10Dim](https://modelscope.cn/models/ddplys/PGuard-GRU-Qwen3-8B-HeadForge-10Dim)（原 9 维零回退 + 第 10 维提示词注入与企业机密防泄露）
+  3. [ddplys/PGuard-GRU-Qwen3-4B-HeadForge-Scratch](https://modelscope.cn/models/ddplys/PGuard-GRU-Qwen3-4B-HeadForge-Scratch)（打破官方白名单，中深层 `[19, 20, 35]` 适配 `Qwen3-4B`）
 
 如果你也在折腾大模型原生流式护栏、深度思考模式防误杀，或者想用消费级显卡给自家业务定制专属 PGuard 维度，欢迎拉取 `PGuard-ThinkForge` 跑一遍实测，也欢迎在评论区交流你的调参和部署踩坑！

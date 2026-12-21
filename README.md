@@ -59,15 +59,15 @@
 
 ---
 
-## 附带可复用开源安全头权重（ModelScope 兼容格式）
+## 附带可复用开源安全头权重（已公开上线 ModelScope）
 
-本项目产出 3 个与官方 `PGuard` 协议 100% 兼容的衍生安全头（附带完整模型卡片与一键上传脚本 [upload_to_modelscope.py](scripts/upload_to_modelscope.py)）：
+本项目产出的 3 个与官方 `PGuard` 协议 100% 兼容的衍生安全头均已公开发布至魔搭社区（可直接使用 `modelscope download` 拉取）：
 
-| 模型名称 | 适配基座 | 训练显存 / 耗时 | 核心特点 |
+| 模型名称（点击直达 ModelScope） | 适配基座 | 训练显存 / 耗时 | 核心特点 |
 | :--- | :--- | :---: | :--- |
-| `PGuard-GRU-Qwen3-8B-HeadForge-LowFP` | `Qwen3-8B` | 552 MB / 8.3 min | Weight-Anchored 低误杀微调 + 抗饱和温度校准 |
-| `PGuard-GRU-Qwen3-8B-HeadForge-10Dim` | `Qwen3-8B` | 116 MB / 50.8 s | 原 9 维 0% 回归 + 第 10 维 Prompt 注入与企业红线 |
-| `PGuard-GRU-Qwen3-4B-HeadForge-Scratch` | `Qwen3-4B` | 385 MB / 10.9 min | 打破官方白名单，中深层 `[19, 20, 35]` 从零训练 |
+| [`ddplys/PGuard-GRU-Qwen3-8B-HeadForge-LowFP`](https://modelscope.cn/models/ddplys/PGuard-GRU-Qwen3-8B-HeadForge-LowFP) | `Qwen3-8B` | 552 MB / 8.3 min | Weight-Anchored 低误杀微调 + 抗饱和温度校准 |
+| [`ddplys/PGuard-GRU-Qwen3-8B-HeadForge-10Dim`](https://modelscope.cn/models/ddplys/PGuard-GRU-Qwen3-8B-HeadForge-10Dim) | `Qwen3-8B` | 116 MB / 50.8 s | 原 9 维 0% 回归 + 第 10 维 Prompt 注入与企业红线 |
+| [`ddplys/PGuard-GRU-Qwen3-4B-HeadForge-Scratch`](https://modelscope.cn/models/ddplys/PGuard-GRU-Qwen3-4B-HeadForge-Scratch) | `Qwen3-4B` | 385 MB / 10.9 min | 打破官方白名单，中深层 `[19, 20, 35]` 从零训练 |
 
 ---
 
