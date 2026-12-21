@@ -44,8 +44,8 @@ python pguard_thinkforge/server.py --model_dir models/Qwen3-8B --quant nf4 --por
 
 | 加码任务 | 对应交付物 | 状态 |
 | :--- | :--- | :---: |
-| 深度评测公开文章 | [article_master_deep_eval.md](article_master_deep_eval.md)（含 5 张高清实测图与完整消融表） | 已就绪 |
-| 发布平台 ≥ 3 个 | 微信公众号 + 稀土掘金 + 知乎（+ 阿里云开发者社区）适配稿已就绪 | 待你发布 |
+| 深度评测公开文章 | [article_master_deep_eval.md](article_master_deep_eval.md)（含 5 张高清实测图与完整消融表） | ✅ 阿里云：https://developer.aliyun.com/article/1803227 <br> ✅ 知乎：https://zhuanlan.zhihu.com/p/2118471462034199627 <br> ✅ 稀土掘金：https://juejin.cn/post/7721604285276946466 （审核中预览：https://juejin.cn/spost/7721604285276946466 ） |
+| 发布平台 ≥ 3 个 | 阿里云开发者社区 + 知乎专栏 + 稀土掘金（3 平台已达成！） | ✅ 已完成 3/3 |
 | 单篇阅读 ≥ 1000 / ≥ 2000 | 配备高点击率“心理热线误杀”悬念标题与 4 组逐 token 实录案例 | 待传播 |
 | 社区精选 / 官方转载 | 含 4 项源码级底层取证 + 首次 Thinking 模式审计 + 35 层 OOD 探针机理图 | 高命中设计 |
 
