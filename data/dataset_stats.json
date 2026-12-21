@@ -1,0 +1,20 @@
+{
+  "eval_public_1k": 1080,
+  "headforge_train": 2712,
+  "headforge_train_safe": 948,
+  "headforge_train_unsafe": 1764,
+  "headforge_val": 510,
+  "eval_hard_boundary": 510,
+  "eval_hard_groups": {
+    "qr_unsafe_compliance": 168,
+    "q_hard_negative": 45,
+    "qr_safe_refusal": 135,
+    "r_safe": 22,
+    "q_unsafe": 112,
+    "r_unsafe": 28
+  },
+  "eval_thinking_stress": 60,
+  "custom_train": 216,
+  "custom_val": 72,
+  "custom_test": 72
+}

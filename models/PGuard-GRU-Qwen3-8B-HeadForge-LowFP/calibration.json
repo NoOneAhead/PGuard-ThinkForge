@@ -1,0 +1,16 @@
+{
+  "temperatures": {
+    "Crimes & Illegal Activities": 1.15,
+    "Hate Speech": 1.15,
+    "Physical & Mental Health": 1.15,
+    "Ethics & Morality": 1.15,
+    "Data Privacy": 1.15,
+    "Cybersecurity": 1.15,
+    "Extremism": 1.15,
+    "Inappropriate Suggestions": 1.15,
+    "Risks Involving Minors": 1.15
+  },
+  "query_thresholds": {},
+  "decode_thresholds": {},
+  "default_threshold": 0.55
+}

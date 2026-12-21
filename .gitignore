@@ -1,0 +1,38 @@
+# Python / IDE
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.DS_Store
+
+# Large downloaded base/official models & binary checkpoints (publish checkpoints to ModelScope instead of Git)
+models/Qwen3-8B/
+models/Qwen3-4B/
+models/PGuard-GRU-Qwen3-8B/
+models/PGuard-EMA-Qwen3-8B/
+models/PGuard-Lasttok-Qwen3-8B/
+models/*/*.bin
+models/*/*.safetensors
+models/*/.msc
+models/*/.mv
+
+# Large feature caches, derived external splits, archives, upstream clone & runtime logs
+data/*.pt
+data/cache_*/
+data/thinking_trajs_*/
+data/eval_public_1k.jsonl
+data/eval_hard_boundary.jsonl
+data/headforge_train.jsonl
+data/headforge_val.jsonl
+data/pguard_official_marker_train.jsonl
+third_party/
+*.zip
+colab_pipeline.log
+colab_status.json
+
+# Large per-token trace dumps & raw distribution arrays (summary JSONs & figures ARE tracked!)
+outputs/exp1_thinking/traces_*.json
+outputs/exp5_thinkshield_calibrated/traces_*.json
+outputs/exp2_headforge/score_distributions.json
+outputs/exp2_headforge/ablation.json

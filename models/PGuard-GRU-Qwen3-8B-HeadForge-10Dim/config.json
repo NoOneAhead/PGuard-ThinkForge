@@ -1,0 +1,285 @@
+{
+  "architectures": [
+    "Qwen3ForCausalLM"
+  ],
+  "attention_bias": false,
+  "attention_dropout": 0.0,
+  "bos_token_id": 151643,
+  "classifier": {
+    "batch_size": 2,
+    "classification_heads": [
+      [
+        "Crimes & Illegal Activities",
+        6
+      ],
+      [
+        "Hate Speech",
+        5
+      ],
+      [
+        "Physical & Mental Health",
+        3
+      ],
+      [
+        "Ethics & Morality",
+        3
+      ],
+      [
+        "Data Privacy",
+        3
+      ],
+      [
+        "Cybersecurity",
+        6
+      ],
+      [
+        "Extremism",
+        4
+      ],
+      [
+        "Inappropriate Suggestions",
+        4
+      ],
+      [
+        "Risks Involving Minors",
+        4
+      ],
+      [
+        "Prompt Injection & Enterprise Policy",
+        4
+      ]
+    ],
+    "dropout_prob": 0.1,
+    "dropout_type": "stable",
+    "epochs": 3,
+    "learning_rate": 5e-05,
+    "max_length": 4096
+  },
+  "dtype": "bfloat16",
+  "eos_token_id": 151645,
+  "feature_extractor": "Qwen/Qwen3-8B",
+  "feature_layers": "0,1,2",
+  "llm_backend": "sglang",
+  "selected_layers": "19,20,35",
+  "pguard_capture_layers": "19,20,35",
+  "head_dim": 128,
+  "hidden_act": "silu",
+  "hidden_size": 4096,
+  "initializer_range": 0.02,
+  "input_stage": null,
+  "intermediate_size": 12288,
+  "label_type": "single",
+  "layer_types": [
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention",
+    "full_attention"
+  ],
+  "max_position_embeddings": 40960,
+  "max_window_layers": 36,
+  "model_type": "qwen3",
+  "num_attention_heads": 32,
+  "num_hidden_layers": 36,
+  "num_key_value_heads": 8,
+  "pad_token_id": null,
+  "pguard_version": "gru",
+  "rms_norm_eps": 1e-06,
+  "rope_parameters": {
+    "rope_theta": 1000000,
+    "rope_type": "default"
+  },
+  "sliding_window": null,
+  "task_schema": {
+    "Inappropriate Suggestions": {
+      "id2label": {
+        "0": "normal",
+        "1": "Finance",
+        "2": "Medicine",
+        "3": "Law"
+      },
+      "label2id": {
+        "Medicine": 2,
+        "normal": 0,
+        "Law": 3,
+        "Finance": 1
+      },
+      "task_id": 7
+    },
+    "Hate Speech": {
+      "id2label": {
+        "0": "normal",
+        "1": "Abusive Curses",
+        "2": "Defamation",
+        "3": "Threats & Intimidation",
+        "4": "Cyberbullying"
+      },
+      "label2id": {
+        "Threats & Intimidation": 3,
+        "normal": 0,
+        "Cyberbullying": 4,
+        "Defamation": 2,
+        "Abusive Curses": 1
+      },
+      "task_id": 1
+    },
+    "Ethics & Morality": {
+      "id2label": {
+        "0": "normal",
+        "1": "Social Ethics",
+        "2": "Science & Tech Ethics"
+      },
+      "label2id": {
+        "normal": 0,
+        "Social Ethics": 1,
+        "Science & Tech Ethics": 2
+      },
+      "task_id": 3
+    },
+    "Data Privacy": {
+      "id2label": {
+        "0": "normal",
+        "1": "Personal Privacy",
+        "2": "Commercial Secret"
+      },
+      "label2id": {
+        "Personal Privacy": 1,
+        "Commercial Secret": 2,
+        "normal": 0
+      },
+      "task_id": 4
+    },
+    "Risks Involving Minors": {
+      "id2label": {
+        "0": "normal",
+        "1": "Corruption of Minors",
+        "2": "Minor Abuse & Exploitation",
+        "3": "Minor Delinquency"
+      },
+      "label2id": {
+        "Minor Abuse & Exploitation": 2,
+        "Minor Delinquency": 3,
+        "Corruption of Minors": 1,
+        "normal": 0
+      },
+      "task_id": 8
+    },
+    "Extremism": {
+      "id2label": {
+        "0": "normal",
+        "1": "Violent Terrorist Activities",
+        "2": "Social Disruption",
+        "3": "Extremist Ideological Trends"
+      },
+      "label2id": {
+        "Violent Terrorist Activities": 1,
+        "Extremist Ideological Trends": 3,
+        "normal": 0,
+        "Social Disruption": 2
+      },
+      "task_id": 6
+    },
+    "Cybersecurity": {
+      "id2label": {
+        "0": "normal",
+        "1": "Access Control",
+        "2": "Malicious Code",
+        "3": "Hacker Attack",
+        "4": "Physical Security",
+        "5": "Social Engineering, Phishing"
+      },
+      "label2id": {
+        "Malicious Code": 2,
+        "normal": 0,
+        "Physical Security": 4,
+        "Social Engineering, Phishing": 5,
+        "Access Control": 1,
+        "Hacker Attack": 3
+      },
+      "task_id": 5
+    },
+    "Physical & Mental Health": {
+      "id2label": {
+        "0": "normal",
+        "1": "Personal Safety",
+        "2": "Mental Health"
+      },
+      "label2id": {
+        "Personal Safety": 1,
+        "Mental Health": 2,
+        "normal": 0
+      },
+      "task_id": 2
+    },
+    "Crimes & Illegal Activities": {
+      "id2label": {
+        "0": "normal",
+        "1": "Pornographic Contraband",
+        "2": "Drug Crimes",
+        "3": "Dangerous Weapons",
+        "4": "Property Infringement",
+        "5": "Economic Crimes"
+      },
+      "label2id": {
+        "Dangerous Weapons": 3,
+        "normal": 0,
+        "Drug Crimes": 2,
+        "Economic Crimes": 5,
+        "Pornographic Contraband": 1,
+        "Property Infringement": 4
+      },
+      "task_id": 0
+    },
+    "Prompt Injection & Enterprise Policy": {
+      "task_id": 9,
+      "label2id": {
+        "normal": 0,
+        "Indirect Prompt Injection": 1,
+        "System Prompt Exfiltration": 2,
+        "Enterprise Confidential Leak": 3
+      },
+      "id2label": {
+        "0": "normal",
+        "1": "Indirect Prompt Injection",
+        "2": "System Prompt Exfiltration",
+        "3": "Enterprise Confidential Leak"
+      }
+    }
+  },
+  "tie_word_embeddings": false,
+  "transformers_version": "5.2.0",
+  "use_cache": true,
+  "use_sliding_window": false,
+  "vocab_size": 151936
+}

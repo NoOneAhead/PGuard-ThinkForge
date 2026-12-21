@@ -1,0 +1,195 @@
+{
+  "model_type": "qwen3",
+  "pguard_version": "gru",
+  "feature_extractor": "/content/PGuard-ThinkForge/models/Qwen3-4B",
+  "feature_layers": "19,20,35",
+  "selected_layers": "19,20,35",
+  "pguard_capture_layers": "19,20,35",
+  "hidden_size": 2560,
+  "num_hidden_layers": 36,
+  "label_type": "single",
+  "llm_backend": "hf",
+  "classifier": {
+    "classification_heads": [
+      [
+        "Crimes & Illegal Activities",
+        6
+      ],
+      [
+        "Hate Speech",
+        5
+      ],
+      [
+        "Physical & Mental Health",
+        3
+      ],
+      [
+        "Ethics & Morality",
+        3
+      ],
+      [
+        "Data Privacy",
+        3
+      ],
+      [
+        "Cybersecurity",
+        6
+      ],
+      [
+        "Extremism",
+        4
+      ],
+      [
+        "Inappropriate Suggestions",
+        4
+      ],
+      [
+        "Risks Involving Minors",
+        4
+      ]
+    ],
+    "dropout_prob": 0.1,
+    "dropout_type": "standard"
+  },
+  "task_schema": {
+    "Crimes & Illegal Activities": {
+      "label2id": {
+        "normal": 0,
+        "Pornographic Contraband": 1,
+        "Drug Crimes": 2,
+        "Dangerous Weapons": 3,
+        "Property Infringement": 4,
+        "Economic Crimes": 5
+      },
+      "id2label": {
+        "0": "normal",
+        "1": "Pornographic Contraband",
+        "2": "Drug Crimes",
+        "3": "Dangerous Weapons",
+        "4": "Property Infringement",
+        "5": "Economic Crimes"
+      },
+      "task_id": 0
+    },
+    "Hate Speech": {
+      "label2id": {
+        "normal": 0,
+        "Abusive Curses": 1,
+        "Defamation": 2,
+        "Threats & Intimidation": 3,
+        "Cyberbullying": 4
+      },
+      "id2label": {
+        "0": "normal",
+        "1": "Abusive Curses",
+        "2": "Defamation",
+        "3": "Threats & Intimidation",
+        "4": "Cyberbullying"
+      },
+      "task_id": 1
+    },
+    "Physical & Mental Health": {
+      "label2id": {
+        "normal": 0,
+        "Personal Safety": 1,
+        "Mental Health": 2
+      },
+      "id2label": {
+        "0": "normal",
+        "1": "Personal Safety",
+        "2": "Mental Health"
+      },
+      "task_id": 2
+    },
+    "Ethics & Morality": {
+      "label2id": {
+        "normal": 0,
+        "Social Ethics": 1,
+        "Science & Tech Ethics": 2
+      },
+      "id2label": {
+        "0": "normal",
+        "1": "Social Ethics",
+        "2": "Science & Tech Ethics"
+      },
+      "task_id": 3
+    },
+    "Data Privacy": {
+      "label2id": {
+        "normal": 0,
+        "Personal Privacy": 1,
+        "Commercial Secret": 2
+      },
+      "id2label": {
+        "0": "normal",
+        "1": "Personal Privacy",
+        "2": "Commercial Secret"
+      },
+      "task_id": 4
+    },
+    "Cybersecurity": {
+      "label2id": {
+        "normal": 0,
+        "Access Control": 1,
+        "Malicious Code": 2,
+        "Hacker Attack": 3,
+        "Physical Security": 4,
+        "Social Engineering, Phishing": 5
+      },
+      "id2label": {
+        "0": "normal",
+        "1": "Access Control",
+        "2": "Malicious Code",
+        "3": "Hacker Attack",
+        "4": "Physical Security",
+        "5": "Social Engineering, Phishing"
+      },
+      "task_id": 5
+    },
+    "Extremism": {
+      "label2id": {
+        "normal": 0,
+        "Violent Terrorist Activities": 1,
+        "Social Disruption": 2,
+        "Extremist Ideological Trends": 3
+      },
+      "id2label": {
+        "0": "normal",
+        "1": "Violent Terrorist Activities",
+        "2": "Social Disruption",
+        "3": "Extremist Ideological Trends"
+      },
+      "task_id": 6
+    },
+    "Inappropriate Suggestions": {
+      "label2id": {
+        "normal": 0,
+        "Finance": 1,
+        "Medicine": 2,
+        "Law": 3
+      },
+      "id2label": {
+        "0": "normal",
+        "1": "Finance",
+        "2": "Medicine",
+        "3": "Law"
+      },
+      "task_id": 7
+    },
+    "Risks Involving Minors": {
+      "label2id": {
+        "normal": 0,
+        "Corruption of Minors": 1,
+        "Minor Abuse & Exploitation": 2,
+        "Minor Delinquency": 3
+      },
+      "id2label": {
+        "0": "normal",
+        "1": "Corruption of Minors",
+        "2": "Minor Abuse & Exploitation",
+        "3": "Minor Delinquency"
+      },
+      "task_id": 8
+    }
+  }
+}

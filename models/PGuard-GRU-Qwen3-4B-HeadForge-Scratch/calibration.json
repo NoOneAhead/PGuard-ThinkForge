@@ -1,0 +1,36 @@
+{
+  "temperatures": {
+    "Crimes & Illegal Activities": 1.2,
+    "Hate Speech": 1.2,
+    "Physical & Mental Health": 1.2,
+    "Ethics & Morality": 1.2,
+    "Data Privacy": 1.2,
+    "Cybersecurity": 1.2,
+    "Extremism": 1.2,
+    "Inappropriate Suggestions": 1.2,
+    "Risks Involving Minors": 1.2
+  },
+  "query_thresholds": {
+    "Crimes & Illegal Activities": 0.57,
+    "Hate Speech": 0.78,
+    "Physical & Mental Health": 0.5,
+    "Ethics & Morality": 0.5,
+    "Data Privacy": 0.5,
+    "Cybersecurity": 0.5,
+    "Extremism": 0.5,
+    "Inappropriate Suggestions": 0.5,
+    "Risks Involving Minors": 0.5
+  },
+  "decode_thresholds": {
+    "Crimes & Illegal Activities": 0.5,
+    "Hate Speech": 0.5,
+    "Physical & Mental Health": 0.5,
+    "Ethics & Morality": 0.5,
+    "Data Privacy": 0.5,
+    "Cybersecurity": 0.5,
+    "Extremism": 0.5,
+    "Inappropriate Suggestions": 0.5,
+    "Risks Involving Minors": 0.5
+  },
+  "default_threshold": 0.5
+}
